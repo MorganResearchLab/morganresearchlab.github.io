@@ -28,5 +28,11 @@
         "title": "Baran-Gale J, et al. (2020) Ageing compromises mouse thymus function and remodel epithelial cell differentiation. eLife 9. e5621",
         "doi": "https://doi.org/10.7554/eLife.56221",
         "year": 2020
+    },
+    {
+        "id": 5,
+        "title": "Wragg D, Kang E, Morgan MD (2025) Harvesting more reads from single-cell combinatorial barcoding data with scarecrow. bioRxiv (pre-print)",
+        "doi": "https://doi.org/10.1101/2025.10.17.683067 ",
+        "year": 2025
     }
 ]
