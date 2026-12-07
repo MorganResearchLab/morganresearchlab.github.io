@@ -92,6 +92,18 @@
             "Board games"
         ]
     }, {
+        "id": 5,
+        "name": "Joseph Léger",
+        "role": "Computational Biology Research Fellow",
+        "join_date": "02-11-2026",
+        "image": "Joseph joins us from ",
+        "bio": [
+            ""
+        ],
+        "tag": [
+            ""
+        ]
+    }, {
         "id": 9999,
         "name": "This might be you!",
         "role": "Scientist",
